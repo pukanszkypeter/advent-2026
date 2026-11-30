@@ -1,0 +1,12 @@
+# Unencrypted content must NEVER be committed
+content/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.heic
+*.HEIC
+*.png
+*.PNG
+!icons/*.png
+.DS_Store

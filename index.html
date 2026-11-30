@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0f2a1f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Advent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>Adventi naptár</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+
+  <main>
+    <section id="login" class="card" hidden>
+      <div class="ornament" aria-hidden="true">🎄</div>
+      <h1>Adventi naptár</h1>
+      <p>Egy meglepetés vár rád. Írd be a titkos jelmondatot!</p>
+      <form id="login-form">
+        <input id="pass" type="password" autocomplete="current-password" autocapitalize="none"
+               autocorrect="off" spellcheck="false" placeholder="Titkos jelmondat" aria-label="Titkos jelmondat" required>
+        <label class="check"><input id="show-pass" type="checkbox"> Jelmondat mutatása</label>
+        <button type="submit" class="btn">Kinyitom ✨</button>
+      </form>
+      <p id="hint" class="hint" hidden></p>
+      <p id="login-error" class="error" role="alert"></p>
+    </section>
+
+    <section id="calendar" hidden>
+      <header>
+        <h1 id="title"></h1>
+        <div id="wreath" role="img">
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle rose"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+        </div>
+        <p id="subtitle"></p>
+      </header>
+      <div id="doors"></div>
+    </section>
+
+    <p id="status" class="status" role="status">Betöltés…</p>
+  </main>
+
+  <dialog id="surprise">
+    <button class="close" aria-label="Bezárás">×</button>
+    <p class="day-label" id="s-day"></p>
+    <h2 id="s-title"></h2>
+    <img id="s-image" alt="" hidden>
+    <p id="s-date" hidden></p>
+    <p id="s-text"></p>
+  </dialog>
+
+  <dialog id="naughty">
+    <div class="ornament" id="n-icon" aria-hidden="true">🎅</div>
+    <p id="n-text"></p>
+    <p class="hint" id="n-when"></p>
+    <button class="btn close">Jó, megvárom 🙈</button>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
